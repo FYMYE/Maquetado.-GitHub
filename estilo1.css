@@ -1,0 +1,36 @@
+#contenedor{
+
+    width:90%;
+    margin:auto;
+    background-color:#263d62;
+}
+
+#encabezado{
+    text-align:center;
+    background-color: #09135e;
+    align-self:center;
+}
+
+#menu{
+    background-color: #312972;
+    text-align: center;
+}
+
+#derecha{
+    float: right;
+    background-color: #8c8bc2;
+    width: 80%;
+}
+
+#izquierda{
+    background-color: #34257e;
+    float: left;
+    width: 20%;
+    text-align: center;
+}
+
+#piepagina{
+    clear: both;
+    background-color: #8f0884;
+    text-align: center;
+}
